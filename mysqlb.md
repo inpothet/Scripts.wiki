@@ -4,6 +4,8 @@ It checks what databases it can see and dumps each of them in the defined folder
 
 The naming of the backups are "database_name-day_month_year.sql"
 
+Each backup gets stored in a folder named the date of the backup
+
 The script requires the following data:
 * username
 * password
