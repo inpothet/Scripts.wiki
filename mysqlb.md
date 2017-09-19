@@ -9,3 +9,5 @@ The script requires the following data:
 * password
 * host
 * Backup location (Must exists)
+
+At the end the backup of each database is individually compressed in a GZ archive
